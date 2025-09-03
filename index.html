@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Updated Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- -------- Header Section -------- -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <img src="images/logo1.png.png" class="logo" alt="Logo">
+        <!-- FIX: changed id from sidemenue -> sidemenu -->
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fas fa-times" onclick="closemenu()"></i>
+        </ul>
+        <!-- FIX: spacing in onclick -->
+        <i class="fas fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Web Designer</p>
+        <h1>Hi, I'm <span>Aniket</span><br>Srivastava From Prayagraj</h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- -------- About Section -------- -->
+  <section id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="images/user2.png" alt="User Photo">
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>
+            A web designer creates the visual layout and overall user experience of a website, focusing on
+            its aesthetics, navigation, and user-friendliness. They are distinct from web developers,
+            who write the underlying code to make the website function.
+          </p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills', this)">Skills</p>
+            <p class="tab-links" onclick="opentab('experience', this)">Experience</p>
+            <p class="tab-links" onclick="opentab('education', this)">Education</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span>Web Designing</span><br>HTML, CSS, JavaScript</li>
+              <li><span>Languages</span><br>HTML, CSS, JavaScript, Bootstrap</li>
+              <li><span>Tools</span><br>Notepad++, Visual Studio Code</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span>Hands on</span><br>Developing Web Applications</li>
+              <li><span>Hands on</span><br>Visual Studio Code</li>
+              <li><span>Hands on</span><br>Web Designing</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>MCA</span><br>Uttar Pradesh Rajshree Tandon Open University (2023 - 2025)</li>
+              <li><span>BCA</span><br>United Institute Of Management, Naini Prayagraj (2018 - 2021)</li>
+              <li><span>2018</span><br>Developing Web Application Training at NIIT</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Project Section -------------- -->
+  <section id="project">
+    <div class="container">
+      <h1 class="sub-title">My Projects</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-school"></i>
+          <h2>School Website</h2>
+          <p>A school website is an online platform built and maintained by a school to share information
+            with parents, students, and the community.</p>
+          <a href="https://aniket710srivastava-creator.github.io/Schoolwebsite.github.in">Learn more</a>
+        </div>
+        <div>
+         <i class="fa-solid fa-plane"></i>
+          <h2>Tour Travel Website</h2>
+          <p>A tour travel website is an online platform or digital storefront where businesses and
+            individuals showcase and sell travel-related services.</p>
+          <a href=" https://aniket710srivastava-creator.github.io/Travelwebsite.github.in">Learn more</a>
+        </div>
+        <div>
+         <i class="fa-solid fa-building-columns"></i>
+          <h2>College Website</h2>
+          <p>A college website is an online resource where prospective students and families can
+            explore campus, facilities, academics, and programs.</p>
+          <a href="#">Learn more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Portfolio Section ----------- -->
+  <section id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="images/work-1.png" alt="School Website Screenshot">
+          <div class="layer">
+            <h3>School Website</h3>
+            <p>A school website is an online platform built and maintained by a school to share information
+            with parents, students, and the community</p>
+            <a href=""><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="images/work2.png.png" alt="Tour Travel Website Screenshot">
+          <div class="layer">
+            <h3>Tour Travel Website</h3>
+            <p>A tour travel website is an online platform or digital storefront where businesses and
+            individuals showcase and sell travel-related services</p>
+            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="images/work3.png" alt="College Website Screenshot">
+          <div class="layer">
+            <h3>College Website</h3>
+            <p>A college website is an online resource where prospective students and families can
+            explore campus, facilities, academics, and programs.</p>
+            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See more</a>
+    </div>
+
+    <!-- ------------contact---------- -->
+    <div id="contact" class="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i> contact: aniketsrivastava512@gmail.com</p>
+            <p><i class="fas fa-phone-square-alt"></i> 9794186062</p>
+            <div class="social-icons">
+              <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter-square"></i></a>
+            </div>
+            <a href="images/my-cv.pdf" download class="btn">Download CV</a>
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required>
+              <input type="email" name="email" placeholder="Your Email" required>
+              <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>copyright @ Aniket. Made with <i class="fa-solid fa-heart"></i> by Aniket Srivastava</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname, element) {
+      for (tablink of tablinks){
+        tablink.classList.remove("active-link");
+      }
+      for (tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+
+  <script>
+    // FIX: id matched correctly (sidemenu)
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu() {
+      sidemenu.style.right = "0";
+    }
+    function closemenu() {
+      sidemenu.style.right = "-200px";}
+  </script>
+  <script>
+    const scriptURL ='https://script.google.com/macros/s/AKfycbz4tHsegzDxZ2KT6AwzZb1TU31mvM6iRABtZdATwh11niir2Ssp-dZPzeiyfrawEk6p/exec'
+    const form = document.forms['submit-to-google-sheet']
+    
+    from.addEventListner('submit', e => { 
+      e.preventDefault()
+      fetch(scriptURL,{ method: 'POST', body: new FormData(form)})
+      .then(response => console.log('success!', response))
+      .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+
+</body>
+</html>
